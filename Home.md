@@ -99,12 +99,12 @@ This plugin was designed pre Android 6 thus all permissions were GRANTED by defa
 
 In the end, its better to completely separate these two functions out, to do so, use the following outline:
 
-> cordova-plugin-diagostic
->    -> isContactsAuthorized
->       -> NO, then get permission: requestContactsAuthorization
->    -> If GRANTED, cordova-plugin-contacts to retrieve contacts
-> .then()
-> cordova-plugin-diagnostic
->    -> getPermissionAuthorizationStatus
->       -> NO, then get permission: requestRuntimePermission
->    -> If GRANTED, cordova-plugin-sim to retrieve SIM Card OR DeviceInformation (SIM returns way more info)
+    cordova-plugin-diagostic
+       -> isContactsAuthorized
+          -> NO, then get permission: requestContactsAuthorization
+       -> If GRANTED, cordova-plugin-contacts to retrieve contacts
+    .then()
+    cordova-plugin-diagnostic
+       -> getPermissionAuthorizationStatus
+          -> NO, then get permission: requestRuntimePermission
+       -> If GRANTED, cordova-plugin-sim to retrieve SIM Card OR DeviceInformation (SIM returns way more info)
