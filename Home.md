@@ -70,7 +70,7 @@ Define your promises:
 >           "account4Type": "com.android.email",
 >           "account5Name": "user5@hotmail.com:Outlook",
 >           "account5Type": "com.microsoft.office.outlook.USER_ACCOUNT",
->           "account6Name": "googleUser@gmail.com",
+>           "account6Name": "googleUser@gmail.com",  <-- FIRST com.google account IS the phones main/playstore account
 >           "account6Type": "com.google",
 >           "account7Name": "anotherAccount@gmail.com",
 >           "account7Type": "com.google",
