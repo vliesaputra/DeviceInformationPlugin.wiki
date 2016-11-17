@@ -21,19 +21,19 @@ Define your promises:
 >       return q.promise ;
 >     }
 
->    function getContactsAuth(){
->      var q = $q.defer();
->      cordova.plugins.diagnostic.isContactsAuthorized(function(status) {
->        if (status == false) {
->          cordova.plugins.diagnostic.requestContactsAuthorization(function(status){
->            q.resolve(status) ;
->          }) ;
->        } else {
->          q.resolve(status) ;
->        }
->      }) ;
->      return q.promise ;
->    }
+>     function getContactsAuth(){
+>       var q = $q.defer();
+>       cordova.plugins.diagnostic.isContactsAuthorized(function(status) {
+>         if (status == false) {
+>           cordova.plugins.diagnostic.requestContactsAuthorization(function(status){
+>             q.resolve(status) ;
+>           }) ;
+>         } else {
+>           q.resolve(status) ;
+>         }
+>       }) ;
+>       return q.promise ;
+>     }
 
 // Call the Promises - IN THIS ORDER
  getReadPhoneAuth().then(function(status) {
