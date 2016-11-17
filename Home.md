@@ -35,7 +35,7 @@ Define your promises:
 >       return q.promise ;
 >     }
 
-> // Call the Promises - IN THIS ORDER 
+// Call the Promises - IN THIS ORDER 
 >     getReadPhoneAuth().then(function(status) {
 >      if (status == "GRANTED") {
 >       var devInfo = cordova.require("cordova/plugin/DeviceInformation") ;
