@@ -5,21 +5,21 @@ For Android 6 and greater this plugin will need TWO permissions, and the two per
 In this example, we are using cordova-plugin-diagnostic to check for permissions and, if necessary, ask for permissions:
 
 Define your promises:
-   function getReadPhoneAuth(){
-     var q = $q.defer();
-     cordova.plugins.diagnostic.getPermissionAuthorizationStatus(function(status) {
-       if (status == "NOT_REQUESTED") {
-         cordova.plugins.diagnostic.requestRuntimePermission(function(status){
-           q.resolve(status) ;
-         },function(err) {console.log("ReadPhone ask Permission error: "+err) ;
-         },cordova.plugins.diagnostic.permission.READ_PHONE_STATE) ;
-       } else {
-         q.resolve(status) ;
-       }
-     },function(err) {console.log("ReadPhone check permission error: "+err) ;
-     },cordova.plugins.diagnostic.permission.READ_PHONE_STATE) ;
-     return q.promise ;
-   }
+    function getReadPhoneAuth(){
+      var q = $q.defer();
+      cordova.plugins.diagnostic.getPermissionAuthorizationStatus(function(status) {
+        if (status == "NOT_REQUESTED") {
+          cordova.plugins.diagnostic.requestRuntimePermission(function(status){
+            q.resolve(status) ;
+          },function(err) {console.log("ReadPhone ask Permission error: "+err) ;
+          },cordova.plugins.diagnostic.permission.READ_PHONE_STATE) ;
+        } else {
+          q.resolve(status) ;
+        }
+      },function(err) {console.log("ReadPhone check permission error: "+err) ;
+      },cordova.plugins.diagnostic.permission.READ_PHONE_STATE) ;
+      return q.promise ;
+    }
 
    function getContactsAuth(){
      var q = $q.defer();
